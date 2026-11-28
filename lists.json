@@ -1516,6 +1516,12 @@
       "url": "https://www.youtube.com/watch?v=CELNmHwln_c"
     },
     {
+      "name": "OUROBOROS",
+      "url": "https://www.youtube.com/watch?v=Gk1nEhZVP-4",
+      "progress": 52,
+      "unverified": "true"
+    },
+    {
       "name": "Flamewall",
       "url": "https://www.youtube.com/watch?v=x4Io4zkWVRw",
       "thumb": "https://i.ytimg.com/vi/LCd1aljMPWs/maxresdefault.jpg"
@@ -1553,12 +1559,6 @@
       "name": "Infernis",
       "url": "https://www.youtube.com/watch?v=oEaosQ57qzg",
       "progress": 48,
-      "unverified": "true"
-    },
-    {
-      "name": "OUROBOROS",
-      "url": "https://www.youtube.com/watch?v=Gk1nEhZVP-4",
-      "progress": 52,
       "unverified": "true"
     },
     {
