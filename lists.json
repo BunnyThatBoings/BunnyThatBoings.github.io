@@ -1468,9 +1468,8 @@
     },
     {
       "name": "Sweeping Demon II",
-      "url": "https://www.youtube.com/watch?v=L8DeyBdD9oc",
-      "thumb": "https://bing.com/th/id/OVP.KNxpSrSqZ79j53wRc41QcQHgFo?w=424&h=238&c=7&rs=1&qlt=90&o=6&pid=1.7&adlt=strict",
-      "progress": 86,
+      "url": "https://www.youtube.com/watch?v=asjSeDF7x5Y",
+      "progress": 87,
       "unverified": true
     },
     {
@@ -1501,10 +1500,6 @@
       "url": "https://www.youtube.com/watch?v=3CoEaH1CM7o"
     },
     {
-      "name": "Amethyst",
-      "url": "https://www.youtube.com/watch?v=4lfkzz1VCbA"
-    },
-    {
       "name": "Azure Flare",
       "url": "https://www.youtube.com/watch?v=PeT5GAsu-rM",
       "thumb": "https://i.ytimg.com/vi/PM1uFPYGBIA/maxresdefault.jpg",
@@ -1512,8 +1507,24 @@
       "unverified": true
     },
     {
+      "name": "Tunnel of Serpent",
+      "url": "https://www.youtube.com/watch?v=NtMZGXKdHxY",
+      "progress": 60,
+      "unverified": true
+    },
+    {
+      "name": "Amethyst",
+      "url": "https://www.youtube.com/watch?v=4lfkzz1VCbA"
+    },
+    {
       "name": "Thinking Space II",
       "url": "https://www.youtube.com/watch?v=CELNmHwln_c"
+    },
+    {
+      "name": "Silent Circles",
+      "url": "https://www.youtube.com/watch?v=Smejt8yS_Us",
+      "progress": 86,
+      "unverified": true
     },
     {
       "name": "OUROBOROS",
@@ -1522,9 +1533,21 @@
       "unverified": "true"
     },
     {
+      "name": "Aquamarine",
+      "url": "https://www.youtube.com/watch?v=HLqpEKUj5bQ",
+      "progress": 61,
+      "unverified": true
+    },
+    {
       "name": "Flamewall",
       "url": "https://www.youtube.com/watch?v=x4Io4zkWVRw",
       "thumb": "https://i.ytimg.com/vi/LCd1aljMPWs/maxresdefault.jpg"
+    },
+    {
+      "name": "Infernis",
+      "url": "https://www.youtube.com/watch?v=oEaosQ57qzg",
+      "progress": 48,
+      "unverified": "true"
     },
     {
       "name": "Escalator",
@@ -1533,20 +1556,8 @@
       "unverified": true
     },
     {
-      "name": "Silent Circles",
-      "url": "https://www.youtube.com/watch?v=3ANI557EzW8",
-      "progress": 62,
-      "unverified": true
-    },
-    {
       "name": "Artemis 13",
       "url": "https://www.youtube.com/watch?v=FgjOM0ef1N8"
-    },
-    {
-      "name": "Tunnel of Serpent",
-      "url": "https://www.youtube.com/watch?v=M0ZY-laukRg",
-      "progress": 58,
-      "unverified": true
     },
     {
       "name": "Eternal Silence",
@@ -1554,12 +1565,6 @@
       "thumb": "https://i.ytimg.com/vi/nAf6iD9al9w/maxresdefault.jpg",
       "progress": 74,
       "unverified": true
-    },
-    {
-      "name": "Infernis",
-      "url": "https://www.youtube.com/watch?v=oEaosQ57qzg",
-      "progress": 48,
-      "unverified": "true"
     },
     {
       "name": "Old Blade of Justice",
@@ -1570,12 +1575,6 @@
     {
       "name": "Green Bullet",
       "url": "https://www.youtube.com/watch?v=JG-qcvVkZFw"
-    },
-    {
-      "name": "Aquamarine",
-      "url": "https://www.youtube.com/live/gkCEDn54xfc?si=SCx3ZaQbOnn9fPve",
-      "progress": 53,
-      "unverified": true
     },
     {
       "name": "Tidal Wave",
@@ -1595,8 +1594,8 @@
     },
     {
       "name": "Misanthrope",
-      "url": "https://www.youtube.com/watch?v=1WJ_FM1ODbw",
-      "progress": 44,
+      "url": "https://www.youtube.com/watch?v=vrL3XLvdyAU",
+      "progress": 55,
       "unverified": true
     },
     {
@@ -1650,8 +1649,8 @@
     },
     {
       "name": "Silent Clubstep II",
-      "url": "https://www.youtube.com/watch?v=QxQmap48MDA",
-      "progress": 31,
+      "url": "https://www.youtube.com/watch?v=YevXcVn1XEQ",
+      "progress": 32,
       "unverified": true
     },
     {
