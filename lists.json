@@ -283,21 +283,6 @@
       }
     },
     {
-      "name": "Old Orochi",
-      "url": "https://www.youtube.com/watch?v=YxtFAQtLYQY",
-      "thumb": "https://i.ytimg.com/vi/0kZ56QriC1k/maxresdefault.jpg",
-      "tags": [
-        "ship",
-        "nerve control",
-        "long"
-      ],
-      "opinions": {
-        "overrated": "",
-        "fairlyPlaced": "SeptaGon7",
-        "underrated": ""
-      }
-    },
-    {
       "name": "Tremor",
       "url": "https://www.youtube.com/watch?v=S4NSMeHe16s",
       "tags": [
@@ -337,6 +322,21 @@
       "opinions": {
         "overrated": "",
         "fairlyPlaced": "TheGoldenBo, Nickname09, dovv1n",
+        "underrated": ""
+      }
+    },
+    {
+      "name": "Old Orochi",
+      "url": "https://www.youtube.com/watch?v=YxtFAQtLYQY",
+      "thumb": "https://i.ytimg.com/vi/0kZ56QriC1k/maxresdefault.jpg",
+      "tags": [
+        "ship",
+        "nerve control",
+        "long"
+      ],
+      "opinions": {
+        "overrated": "Tazik",
+        "fairlyPlaced": "SeptaGon7, Diamond, Stax",
         "underrated": ""
       }
     },
