@@ -16,23 +16,6 @@
       }
     },
     {
-      "name": "Society",
-      "url": "https://www.youtube.com/watch?v=3CoEaH1CM7o",
-      "tags": [
-        "ship",
-        "ufo",
-        "wave",
-        "nerve control",
-        "timings",
-        "chokepoints"
-      ],
-      "opinions": {
-        "overrated": "",
-        "fairlyPlaced": "wPopoff",
-        "underrated": ""
-      }
-    },
-    {
       "name": "Amethyst",
       "url": "https://www.youtube.com/watch?v=4lfkzz1VCbA",
       "tags": [
@@ -58,9 +41,26 @@
         "long"
       ],
       "opinions": {
-        "overrated": "",
-        "fairlyPlaced": "wPopoff",
+        "overrated": "wPopoff",
+        "fairlyPlaced": "A6",
         "underrated": "Zoink"
+      }
+    },
+    {
+      "name": "Society",
+      "url": "https://www.youtube.com/watch?v=3CoEaH1CM7o",
+      "tags": [
+        "ship",
+        "ufo",
+        "wave",
+        "nerve control",
+        "timings",
+        "chokepoints"
+      ],
+      "opinions": {
+        "overrated": "",
+        "fairlyPlaced": "A6, Zoink",
+        "underrated": "wPopoff"
       }
     },
     {
@@ -1496,10 +1496,6 @@
       "unverified": true
     },
     {
-      "name": "Society",
-      "url": "https://www.youtube.com/watch?v=3CoEaH1CM7o"
-    },
-    {
       "name": "Azure Flare",
       "url": "https://www.youtube.com/watch?v=PeT5GAsu-rM",
       "thumb": "https://i.ytimg.com/vi/PM1uFPYGBIA/maxresdefault.jpg",
@@ -1519,6 +1515,10 @@
     {
       "name": "Thinking Space II",
       "url": "https://www.youtube.com/watch?v=CELNmHwln_c"
+    },
+    {
+      "name": "Society",
+      "url": "https://www.youtube.com/watch?v=3CoEaH1CM7o"
     },
     {
       "name": "Silent Circles",
