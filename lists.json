@@ -16,6 +16,21 @@
       }
     },
     {
+      "name": "Artemis 13",
+      "url": "https://www.youtube.com/watch?v=FgjOM0ef1N8",
+      "tags": [
+        "cube",
+        "ship",
+        "timings",
+        "long"
+        ],
+      "opinions": {
+        "overrated": "Zoink",
+        "fairlyPlaced": "Kaza, Thnnder, Anonymous Player",
+        "underrated": ""
+      }
+    },
+    {
       "name": "Amethyst",
       "url": "https://www.youtube.com/watch?v=4lfkzz1VCbA",
       "tags": [
@@ -59,23 +74,8 @@
       ],
       "opinions": {
         "overrated": "",
-        "fairlyPlaced": "A6, Zoink",
+        "fairlyPlaced": "A6, Zoink, Anonymous Player",
         "underrated": "wPopoff"
-      }
-    },
-    {
-      "name": "Artemis 13",
-      "url": "https://www.youtube.com/watch?v=FgjOM0ef1N8",
-      "tags": [
-        "cube",
-        "ship",
-        "timings",
-        "long"
-        ],
-      "opinions": {
-        "overrated": "",
-        "fairlyPlaced": "Zoink",
-        "underrated": "Kaza, Thnnder, Anonymous Player"
       }
     },
     {
@@ -1509,16 +1509,16 @@
       "unverified": true
     },
     {
+      "name": "Artemis 13",
+      "url": "https://www.youtube.com/watch?v=FgjOM0ef1N8"
+    },
+    {
       "name": "Amethyst",
       "url": "https://www.youtube.com/watch?v=4lfkzz1VCbA"
     },
     {
       "name": "Thinking Space II",
       "url": "https://www.youtube.com/watch?v=CELNmHwln_c"
-    },
-    {
-      "name": "Society",
-      "url": "https://www.youtube.com/watch?v=3CoEaH1CM7o"
     },
     {
       "name": "Silent Circles",
@@ -1539,8 +1539,8 @@
       "unverified": true
     },
     {
-      "name": "Artemis 13",
-      "url": "https://www.youtube.com/watch?v=FgjOM0ef1N8"
+      "name": "Society",
+      "url": "https://www.youtube.com/watch?v=3CoEaH1CM7o"
     },
     {
       "name": "Flamewall",
