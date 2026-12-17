@@ -237,7 +237,8 @@
     "Acheron",
     "Tunnel of Despair",
     "Kyouki",
-    "KOCMOC"
+    "KOCMOC",
+    "SKRTSKRTSKRTSKRT (V)"
   ],
   "GGonop": [
     "Labyrinth (V)",
@@ -587,7 +588,7 @@
   "구아이": [
     "Silent clubstep",
     "KOCMOC",
-    "zorin"
+    "zorin (V)"
   ],
   "MostDefinitelyAlbert": [
     "Silent clubstep",
@@ -683,6 +684,7 @@
     "Abyss of Darkness",
     "Kyouki",
     "Slaughterhouse",
+    "Sacrifice (V)",
     "The Lightning Rod",
     "Deimos",
     "Sakupen Circles",
@@ -728,6 +730,7 @@
     "Anathema",
     "Acheron",
     "Kyouki",
+    "voicesinmyhead (V)",
     "Subterminal Point",
     "Slaughterhouse",
     "KOCMOC",
@@ -927,7 +930,6 @@
   ],
   "NucDev": [
     "INTERCONNECTED (V)",
-    "my backyard (V)",
     "VSC"
   ],
   "zStucc": [
@@ -988,6 +990,9 @@
   "Reapavon": [
     "Slaughterhouse"
   ],
+  "funkydoug": [
+    "chloride hexahydrate (V)"
+  ],
   "Lobster": [
     "Cyber Raptor (V)"
   ],
@@ -1020,6 +1025,13 @@
     "VSC",
     "Slaughterhouse",
     "Sakupen Circles"
+  ],
+  "Cala": [
+    "ZANBOT (V)"
+  ],
+  "Karma": [
+    "Acheron",
+    "BASSLINE JUNKIE (V)"
   ],
   "LordVadercraft": [
     "Centipede (V)",
@@ -1054,6 +1066,6 @@
   "Wain": [
     "KILLSTEALER",
     "CHIL",
-    "Prismline"
+    "Prismline (V)"
   ]
 }
