@@ -701,6 +701,20 @@
       }
     },
     {
+      "name": "MAX NRG",
+      "url": "https://www.youtube.com/watch?v=XwZlKRRkctU",
+      "tags": [
+        "cube",
+        "wave",
+        "spider"
+      ],
+      "opinions": {
+        "overrated": "",
+        "fairlyPlaced": "saturman",
+        "underrated": ""
+	  }
+    },
+    {
       "name": "Abyss of Darkness",
       "url": "https://www.youtube.com/watch?v=ejJkpqcMMCY",
       "tags": [
@@ -1435,20 +1449,6 @@
         "overrated": "",
         "fairlyPlaced": "Nkontion",
         "underrated": ""
-      }
-    },
-    {
-      "name": "The Lightning Rod",
-      "url": "https://www.youtube.com/watch?v=nQDTi077O6M",
-      "tags": [
-        "memory",
-        "timings",
-        "long"
-      ],
-      "opinions": {
-        "overrated": "Whizkid05",
-        "fairlyPlaced": "Laniakea",
-        "underrated": "GuillExprex52, kloone"
       }
     }
   ],
