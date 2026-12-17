@@ -299,20 +299,6 @@
       }
     },
     {
-      "name": "Tremor",
-      "url": "https://www.youtube.com/watch?v=S4NSMeHe16s",
-      "tags": [
-        "wave",
-        "timings",
-        "short"
-      ],
-      "opinions": {
-        "overrated": "",
-        "fairlyPlaced": "Tazik, VoltrixAce",
-        "underrated": ""
-      }
-    },
-    {
       "name": "Quanteuse processing",
       "url": "https://www.youtube.com/watch?v=j5NC0u1Q91Q",
       "tags": [
@@ -488,23 +474,6 @@
       }
     },
     {
-      "name": "Illusion Of Hell",
-      "url": "https://www.youtube.com/watch?v=nBmjrlmzUxE",
-      "tags": [
-        "cube",
-        "ship",
-        "UFO",
-        "wave",
-        "timings",
-        "short"
-      ],
-      "opinions": {
-        "overrated": "",
-        "fairlyPlaced": "Tazik",
-        "underrated": "seels"
-      }
-    },
-    {
       "name": "SANGUINE",
       "url": "https://www.youtube.com/watch?v=cBVlGzobmsA",
       "tags": [
@@ -577,6 +546,37 @@
         "overrated": "Surrounded",
         "fairlyPlaced": "ellie, Timy, Wity",
         "underrated": "Diamond"
+      }
+    },
+	  {
+      "name": "Tremor",
+      "url": "https://www.youtube.com/watch?v=S4NSMeHe16s",
+      "tags": [
+        "wave",
+        "timings",
+        "short"
+      ],
+      "opinions": {
+        "overrated": "",
+        "fairlyPlaced": "Tazik, OverGD, Diamond",
+        "underrated": "VoltrixAce"
+      }
+    },
+	  {
+      "name": "Illusion Of Hell",
+      "url": "https://www.youtube.com/watch?v=nBmjrlmzUxE",
+      "tags": [
+        "cube",
+        "ship",
+        "UFO",
+        "wave",
+        "timings",
+        "short"
+      ],
+      "opinions": {
+        "overrated": "",
+        "fairlyPlaced": "Tazik, Diamond",
+        "underrated": "seels"
       }
     },
     {
