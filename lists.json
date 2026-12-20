@@ -490,23 +490,6 @@
       }
     },
     {
-      "name": "Forgotten Maiden",
-      "url": "https://www.youtube.com/watch?v=iulSolHQcw0",
-      "thumb": "thumbs/Forgotten_Maiden.avif",
-      "tags": [
-        "wave",
-        "spider",
-        "timings",
-        "nerve control",
-        "short"
-      ],
-      "opinions": {
-        "overrated": "",
-        "fairlyPlaced": "sydno",
-        "underrated": ""
-      }
-    },
-    {
       "name": "Aquamarine",
       "url": "https://www.youtube.com/watch?v=Q__EnRojGt4",
       "tags": [
@@ -577,6 +560,23 @@
         "overrated": "",
         "fairlyPlaced": "Tazik, Diamond",
         "underrated": "seels"
+      }
+    },
+	  {
+      "name": "Forgotten Maiden",
+      "url": "https://www.youtube.com/watch?v=iulSolHQcw0",
+      "thumb": "thumbs/Forgotten_Maiden.avif",
+      "tags": [
+        "wave",
+        "spider",
+        "timings",
+        "nerve control",
+        "short"
+      ],
+      "opinions": {
+        "overrated": "",
+        "fairlyPlaced": "sydno",
+        "underrated": ""
       }
     },
     {
