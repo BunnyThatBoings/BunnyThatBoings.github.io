@@ -744,6 +744,19 @@
         "underrated": ""
       }
     },
+	{
+      "name": "spaceship redux",
+      "url": "https://youtube.com/watch?v=hfI8OokYC1w",
+      "tags": [
+        "wave",
+        "medium"
+      ],
+      "opinions": {
+        "overrated": "",
+        "fairlyPlaced": "Pluntix",
+        "underrated": ""
+      }
+    },
     {
       "name": "Abyss of Darkness",
       "url": "https://www.youtube.com/watch?v=ejJkpqcMMCY",
@@ -1437,21 +1450,6 @@
         "overrated": "Tihra, wPopoff",
         "fairlyPlaced": "tera, ellie",
         "underrated": "Trick, Netermind, seels"
-      }
-    },
-    {
-      "name": "Unnerfed Innards",
-      "url": "https://www.youtube.com/watch?v=K77leSnLP0Y",
-      "tags": [
-        "wave",
-        "spider",
-        "chokepoints",
-        "long"
-      ],
-      "opinions": {
-        "overrated": "Hover",
-        "fairlyPlaced": "Eandis, Midgatal",
-        "underrated": ""
       }
     }
   ],
