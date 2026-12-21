@@ -1506,8 +1506,8 @@
     },
     {
       "name": "Tunnel of Serpent",
-      "url": "https://www.youtube.com/watch?v=NtMZGXKdHxY",
-      "progress": 60,
+      "url": "https://www.youtube.com/watch?v=EXFRt5sNzic",
+      "progress": 78,
       "unverified": true
     },
     {
@@ -1522,6 +1522,12 @@
       "name": "Thinking Space II",
       "url": "https://www.youtube.com/watch?v=CELNmHwln_c"
     },
+	{
+      "name": "Aquamarine",
+      "url": "https://www.youtube.com/watch?v=HLqpEKUj5bQ",
+      "progress": 61,
+      "unverified": true
+    },
     {
       "name": "Silent Circles",
       "url": "https://www.youtube.com/watch?v=Smejt8yS_Us",
@@ -1533,12 +1539,6 @@
       "url": "https://www.youtube.com/watch?v=Gk1nEhZVP-4",
       "progress": 52,
       "unverified": "true"
-    },
-    {
-      "name": "Aquamarine",
-      "url": "https://www.youtube.com/watch?v=HLqpEKUj5bQ",
-      "progress": 61,
-      "unverified": true
     },
     {
       "name": "Society",
