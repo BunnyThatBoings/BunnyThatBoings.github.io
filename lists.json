@@ -1260,6 +1260,21 @@
         "underrated": ""
       }
     },
+	  {
+		"name": "Diffraction",
+		"url": "https://www.youtube.com/watch?v=bLURsJv_fKk",
+		"tags": [
+			"ball",
+			"wave",
+			"chokepoints",
+			"XL"
+		],
+		"opinions": {
+			"overrated": "",
+			"fairlyPlaced": "Gamingbyte444",
+			"underrated": ""
+		}
+	  },
     {
       "name": "BASSLINE JUNKIE",
       "url": "https://www.youtube.com/watch?v=db_V19gW0rI",
@@ -1436,20 +1451,6 @@
         "overrated": "vonic",
         "fairlyPlaced": "eastshark, wPopoff",
         "underrated": "npesta"
-      }
-    },
-    {
-      "name": "VSC",
-      "url": "https://www.youtube.com/watch?v=ewlMbTR-c_w",
-      "tags": [
-        "wave",
-        "high CPS",
-        "short"
-      ],
-      "opinions": {
-        "overrated": "Tihra, wPopoff",
-        "fairlyPlaced": "tera, ellie",
-        "underrated": "Trick, Netermind, seels"
       }
     }
   ],
