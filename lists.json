@@ -133,6 +133,19 @@
         "underrated": ""
       }
     },
+	{
+      "name": "WarCora",
+      "url": "https://www.youtube.com/watch?v=dIYyhFT3MxY",
+      "tags": [
+        "timings",
+        "long"
+      ],
+      "opinions": {
+        "overrated": "",
+        "fairlyPlaced": "seregiusz",
+        "underrated": ""
+      }
+    },
     {
       "name": "IT MEANS EVERYTHING",
       "url": "https://www.youtube.com/watch?v=_QV11PEwiIo",
@@ -1437,21 +1450,6 @@
         "fairlyPlaced": "zLevii, Hipo, Abdieldevil, Scotchtape",
         "underrated": ""
       }
-    },
-    {
-      "name": "Silentlocked",
-      "url": "https://www.youtube.com/watch?v=O-IQeUdEGvI",
-      "tags": [
-        "high CPS",
-        "timings",
-        "chokepoints",
-        "long"
-      ],
-      "opinions": {
-        "overrated": "vonic",
-        "fairlyPlaced": "eastshark, wPopoff",
-        "underrated": "npesta"
-      }
     }
   ],
   "futureVideos": [
@@ -1610,6 +1608,10 @@
       "name": "Labyrinth",
       "url": "https://www.youtube.com/watch?v=jNQVG9iZPGo"
     },
+	{
+	  "name": "WarCora",
+      "url": "https://www.youtube.com/watch?v=dIYyhFT3MxY"
+	},
     {
       "name": "IT MEANS EVERYTHING",
       "url": "https://www.youtube.com/watch?v=_QV11PEwiIo"
