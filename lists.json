@@ -907,18 +907,6 @@
       }
     },
     {
-      "name": "FIBERGLASS",
-      "url": "https://www.youtube.com/watch?v=VCp8bv8AM54",
-      "tags": [
-        "long"
-      ],
-      "opinions": {
-        "overrated": "",
-        "fairlyPlaced": "Duv",
-        "underrated": ""
-      }
-    },
-    {
       "name": "SKRTSKRTSKRTSKRT",
       "url": "https://www.youtube.com/watch?v=wHZ_WQlsKtA",
       "tags": [
@@ -1449,6 +1437,21 @@
         "overrated": "Cuatrocientos, whfyre, agonom",
         "fairlyPlaced": "zLevii, Hipo, Abdieldevil, Scotchtape",
         "underrated": ""
+      }
+    },
+	{
+      "name": "Silentlocked",
+      "url": "https://www.youtube.com/watch?v=O-IQeUdEGvI",
+      "tags": [
+        "high CPS",
+        "timings",
+        "chokepoints",
+        "long"
+      ],
+      "opinions": {
+        "overrated": "vonic",
+        "fairlyPlaced": "eastshark, wPopoff",
+        "underrated": "npesta"
       }
     }
   ],
